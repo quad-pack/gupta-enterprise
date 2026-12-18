@@ -179,6 +179,35 @@ export default async function MachineDetailPage({
             </div>
           </div>
 
+          {machine.videoSrc && (
+            <div className="bg-brand-navy text-white rounded-3xl border border-slate-800 p-6 sm:p-8 shadow-md space-y-4">
+              <div className="flex flex-wrap items-center justify-between gap-2">
+                <div>
+                  <span className="inline-flex rounded-full bg-amber-500/20 border border-amber-400/30 px-3 py-0.5 text-[10px] font-bold uppercase tracking-wider text-amber-300">
+                    Installed at Client Site • Noise-Free Video
+                  </span>
+                  <h2 className="text-lg sm:text-xl font-extrabold mt-2">
+                    {machine.videoTitle || `${machine.name} Running Live at Client Site`}
+                  </h2>
+                </div>
+                <span className="text-xs font-mono text-slate-300 bg-slate-900 border border-slate-700 px-3 py-1 rounded-lg">
+                  {machine.modelCode}
+                </span>
+              </div>
+              <div className="rounded-2xl overflow-hidden border border-slate-700 bg-black">
+                <video
+                  controls
+                  playsInline
+                  preload="metadata"
+                  poster={machine.videoPoster}
+                  className="w-full max-h-[500px] mx-auto"
+                >
+                  <source src={machine.videoSrc} type="video/mp4" />
+                </video>
+              </div>
+            </div>
+          )}
+
           {machine.secondaryImage && (
             <div className="bg-white rounded-3xl border border-slate-200 p-6 shadow-xs space-y-4">
               <div className="flex flex-wrap items-center justify-between gap-2">

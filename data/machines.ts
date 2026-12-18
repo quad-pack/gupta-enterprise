@@ -22,6 +22,9 @@ export interface MachineItem {
   image: string;
   secondaryImage?: string;
   imageFit?: "cover" | "contain";
+  videoSrc?: string;
+  videoPoster?: string;
+  videoTitle?: string;
   maxSpeed: string;
   workingWidth: string;
   substrates: string[];
@@ -302,6 +305,9 @@ export const MACHINES: MachineItem[] = [
       "Specialized pharmaceutical aluminium blister foil coater engineered to apply precision VMCH Heat-Seal Lacquer (5 heating + 2 cooling zones) alongside reverse shellac print primer in one continuous pass.",
     image: "/images/machines/vmch-coater.jpg",
     imageFit: "contain",
+    videoSrc: "/videos/hsl-coating-client.mp4",
+    videoPoster: "/images/gallery/poster-hsl-client.jpg",
+    videoTitle: "HSL / VMCH Blister Coating Machine Running at Client Site",
     maxSpeed: "100 MPM",
     workingWidth: "1000 mm",
     substrates: ["Blister Aluminium Foil 20–25 µm"],
@@ -375,6 +381,9 @@ export const MACHINES: MachineItem[] = [
       "Solventless thermal-nip laminator pairing pharma-grade aluminium foil directly with poly film over a heated drum, complete with chilled cooling roller and reverse shellac gravure wash unit.",
     image: "/images/machines/heat-press-laminator.jpg",
     imageFit: "contain",
+    videoSrc: "/videos/heat-press-client.mp4",
+    videoPoster: "/images/gallery/poster-heat-press-client.jpg",
+    videoTitle: "Heat & Press Lamination Machine Running at Client Site",
     maxSpeed: "100 MPM",
     workingWidth: "1000 mm",
     substrates: ["Pharma Al Foil 20–50 µm", "LDPE Film 100–150 µm"],
@@ -406,6 +415,9 @@ export const MACHINES: MachineItem[] = [
       "Multi-station pharmaceutical cold-form Alu-Alu laminating line engineered for zero-curl, pinhole-free bonding of OPA (Nylon), Soft-Temper Aluminium Foil (45–60 µm), and Rigid PVC.",
     image: "/images/machines/alu-alu-laminator.jpg",
     secondaryImage: "/images/machines/alu-alu-laminator-line.jpg",
+    videoSrc: "/videos/alu-alu-triplex-client.mp4",
+    videoPoster: "/images/gallery/poster-alu-alu-client.jpg",
+    videoTitle: "Alu-Alu Cold-Form Triplex Laminator Running at Client Site",
     maxSpeed: "100 – 120 MPM",
     workingWidth: "800 / 1000 mm",
     substrates: ["OPA (25 µm)", "Soft Al Foil (45–60 µm)", "Rigid PVC (60 µm)", "Cold-Form Pharma Foil"],
@@ -515,6 +527,53 @@ export const GALLERY_ITEMS = [
   { id: "g15", src: "/images/machines/heat-press-laminator.jpg", title: "Heat & Press Foil-LDPE Lamination Unit (GE-HP 100)", category: "Lamination", fit: "contain" as const },
   { id: "g16", src: "/images/gallery/shopfloor-centre-slitter.jpg", title: "Centre Slitting Shop-Floor Assembly — Kalol Works", category: "Factory", fit: "cover" as const },
   { id: "g17", src: "/images/gallery/machine-01.jpg", title: "Rotogravure Press Shop-Floor Assembly — Karoli Works", category: "Factory", fit: "cover" as const },
+];
+
+export interface ClientSiteVideo {
+  id: string;
+  title: string;
+  modelCode: string;
+  slug: string;
+  summary: string;
+  src: string;
+  poster: string;
+  duration: string;
+}
+
+export const CLIENT_SITE_VIDEOS: ClientSiteVideo[] = [
+  {
+    id: "v-alu-alu",
+    title: "Alu-Alu Cold-Form Triplex Laminator",
+    modelCode: "GE-ALU 100",
+    slug: "alu-alu-lamination-machine",
+    summary:
+      "Cleanroom client-site installation running 3-ply OPA / Soft Aluminium Foil / Rigid PVC cold-form blister laminate cleanly from unwind through heating zones to finished rewind.",
+    src: "/videos/alu-alu-triplex-client.mp4",
+    poster: "/images/gallery/poster-alu-alu-client.jpg",
+    duration: "2:40 • 720p HD",
+  },
+  {
+    id: "v-heat-press",
+    title: "Heat & Press Lamination Machine",
+    modelCode: "GE-HP 100",
+    slug: "heat-press-lamination-machine",
+    summary:
+      "Full continuous floor walkthrough at a client plant demonstrating pharma-grade aluminium foil + LDPE bonding, reverse shellac gravure wash tunnel, chill roller, and smooth foil-poly rewinding.",
+    src: "/videos/heat-press-client.mp4",
+    poster: "/images/gallery/poster-heat-press-client.jpg",
+    duration: "1:49 • 720p HD",
+  },
+  {
+    id: "v-hsl",
+    title: "HSL / VMCH Blister Coating Machine",
+    modelCode: "GE-VMCH 100",
+    slug: "vmch-coating-machine",
+    summary:
+      "Installed Heat-Seal Lacquer (VMCH) pharma blister foil coating line operating multi-zone digital drying tunnels inline with reverse shellac print primer wash and jumbo rewinding.",
+    src: "/videos/hsl-coating-client.mp4",
+    poster: "/images/gallery/poster-hsl-client.jpg",
+    duration: "3:11 • 720p HD",
+  },
 ];
 
 export function getMachineBySlug(slug: string): MachineItem | undefined {
