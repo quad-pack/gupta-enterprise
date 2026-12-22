@@ -212,7 +212,7 @@ export default function MachineFinderAndYieldTool() {
                 className="w-full rounded-xl border border-slate-300 bg-white px-3.5 py-2.5 text-xs font-semibold text-slate-900"
               >
                 <option value="blister_foil">Pharma Blister Al Foil (20–25 µm)</option>
-                <option value="foil_stock">Mill Foil Stock (150–600 µm, CB → MS Spool)</option>
+                <option value="foil_stock">Mill Foil Stock (100–800 µm, CB → MS Spool)</option>
                 <option value="alu_alu_pvc">Alu-Alu Cold Form / Rigid PVC / PVDC</option>
                 <option value="films">Flexible Films (PET, BOPP, LDPE, Laminates)</option>
                 <option value="thick_pvc">Heavy-Gauge PVC / Thick Foil (50–350 µm)</option>

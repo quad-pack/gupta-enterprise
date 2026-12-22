@@ -46,7 +46,7 @@ export default function MachineSchematicSvg({
             : isSep
               ? "Double Web / Foil"
               : isFoilStock
-                ? "CB SPOOL (150-600µm)"
+                ? "CB SPOOL (100-800µm)"
                 : "Jumbo Roll"}
         </text>
 
@@ -54,7 +54,7 @@ export default function MachineSchematicSvg({
 
         {isCoater ? (
           <>
-            {/* Shellac Wash + VMCH 3-Roll + 5+2 Tunnel */}
+            {/* Shellac Wash + VMCH 3-Roll + 6+2 Tunnel */}
             <rect x="150" y="75" width="90" height="34" rx="6" fill="#111827" stroke="#F59E0B" strokeWidth="1.8" />
             <text x="195" y="90" fill="#FDE68A" fontSize="8.5" fontFamily="monospace" textAnchor="middle" fontWeight="bold">
               VMCH 3-ROLL
@@ -64,7 +64,7 @@ export default function MachineSchematicSvg({
             </text>
             <rect x="270" y="88" width="220" height="48" rx="6" fill="#450A0A" stroke="#FB7185" strokeWidth="1.8" />
             <text x="380" y="108" fill="#FECDD3" fontSize="9.5" fontFamily="monospace" textAnchor="middle" fontWeight="bold">
-              5 HEATING + 2 COOLING ZONES
+              6 HEATING + 2 COOLING ZONES
             </text>
             <text x="380" y="124" fill="#FDA4AF" fontSize="8" fontFamily="monospace" textAnchor="middle">
               Teflon Top Dryer Rollers • Individual Air Blowers
@@ -76,7 +76,7 @@ export default function MachineSchematicSvg({
             {/* Foil Unwind -> Hot Drum & Nip <- LDPE Unwind -> Shellac -> Chill Roll */}
             <circle cx="290" cy="48" r="20" fill="#1E293B" stroke="#10B981" strokeWidth="2.5" />
             <text x="290" y="20" fill="#A7F3D0" fontSize="8.5" fontFamily="monospace" textAnchor="middle">
-              LDPE 100-150µm
+              LDPE 20-100µm
             </text>
             <line x1="290" y1="68" x2="290" y2="115" stroke="#10B981" strokeWidth="2.5" />
             <circle cx="290" cy="115" r="22" fill="#7C2D12" stroke="#F59E0B" strokeWidth="2.5" />
@@ -98,10 +98,10 @@ export default function MachineSchematicSvg({
           </>
         ) : isSL ? (
           <>
-            {/* 5-Roller Coating -> Zero Oven -> Sec Unwind + Heated Nip */}
+            {/* 4-Roller Coating -> Zero Oven -> Sec Unwind + Heated Nip */}
             <rect x="175" y="82" width="125" height="44" rx="6" fill="#0F172A" stroke="#14B8A6" strokeWidth="1.8" />
             <text x="237" y="101" fill="#5EEAD4" fontSize="8.5" fontFamily="monospace" textAnchor="middle" fontWeight="bold">
-              5-ROLLER 2K-PU HEAD
+              4-ROLLER 2K-PU HEAD
             </text>
             <text x="237" y="115" fill="#99F6E4" fontSize="7.5" fontFamily="monospace" textAnchor="middle">
               100% Solids • Jacketed
@@ -153,10 +153,10 @@ export default function MachineSchematicSvg({
             {/* OPA/Alu Gravure + Heated Tunnel -> Sec PVC Web -> Chill & Hot Nip */}
             <rect x="155" y="80" width="110" height="42" rx="6" fill="#0F172A" stroke="#F59E0B" strokeWidth="1.8" />
             <text x="210" y="99" fill="#FDE68A" fontSize="8.5" fontFamily="monospace" textAnchor="middle" fontWeight="bold">
-              PU GRAVURE HEAD
+              3-ROLLER COATING
             </text>
             <text x="210" y="112" fill="#CBD5E1" fontSize="7.5" fontFamily="monospace" textAnchor="middle">
-              OPA 25µm + Al 45µm
+              Bath • App • Nip Roll
             </text>
             <rect x="290" y="88" width="170" height="46" rx="6" fill="#450A0A" stroke="#FB7185" strokeWidth="1.6" />
             <text x="375" y="108" fill="#FECDD3" fontSize="9" fontFamily="monospace" textAnchor="middle" fontWeight="bold">
@@ -224,13 +224,13 @@ export default function MachineSchematicSvg({
           </>
         ) : isFoilStock ? (
           <>
-            {/* CB Spool (150-600 um) -> Flattener / Trim -> Primary Inspection -> MS Mill Spool Rewind */}
+            {/* CB Spool (100-800 um) -> Flattener / Trim -> Primary Inspection -> MS Mill Spool Rewind */}
             <rect x="165" y="84" width="130" height="44" rx="6" fill="#0F172A" stroke="#14B8A6" strokeWidth="1.8" />
             <text x="230" y="103" fill="#5EEAD4" fontSize="8.5" fontFamily="monospace" textAnchor="middle" fontWeight="bold">
-              FLATTENER + BRIDLE
+              FLATTENER + TRIM
             </text>
             <text x="230" y="116" fill="#99F6E4" fontSize="7.5" fontFamily="monospace" textAnchor="middle">
-              150–600µm Foil Stock
+              100–800µm • 1600mm
             </text>
             <rect x="330" y="84" width="170" height="44" rx="6" fill="#1E293B" stroke="#F59E0B" strokeWidth="1.8" />
             <text x="415" y="103" fill="#FDE68A" fontSize="8.5" fontFamily="monospace" textAnchor="middle" fontWeight="bold">

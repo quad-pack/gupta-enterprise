@@ -14,7 +14,7 @@ import { COMPANY_INFO } from "@/data/machines";
 export const metadata: Metadata = {
   title: "About Us | Gupta Enterprise — Converting Machinery Manufacturer",
   description:
-    "Learn about Gupta Enterprise at Kalpataru Industrial Estate, Karoli, Kalol, Gandhinagar (Gujarat): engineering Slitting, Foil Rewinding, VMCH Coating & Lamination machinery.",
+    "Learn about Gupta Enterprise at Kalpataru Estate, Karoli Road, Kalol, Gandhinagar (Gujarat): engineering Slitting, Foil Rewinding, VMCH Coating & Lamination machinery.",
 };
 
 export default function AboutPage() {
@@ -44,7 +44,7 @@ export default function AboutPage() {
               Backed by highly experienced converting technocrats who have worked closely with major flexible packaging and aluminium foil houses, <strong>Gupta Enterprise</strong> designs machines built to solve real process challenges rather than off-the-shelf templates.
             </p>
             <p className="text-sm text-slate-600 leading-relaxed">
-              Beyond standard flexible pouch converting equipment, we engineer specialized machines for Pharmaceutical Aluminium Blister Foil, Alu-Alu, and Rigid PVC/PVDC converting—including Cantilever Slitter Rewinders up to 750 MPM and 5-zone VMCH + reverse Shellac coating lines.
+              Beyond standard flexible pouch converting equipment, we engineer specialized machines for Pharmaceutical Aluminium Blister Foil, Alu-Alu, and Rigid PVC/PVDC converting—including Cantilever Slitter Rewinders up to 750 MPM and 6+2 zone VMCH + reverse Shellac coating lines.
             </p>
             <p className="text-sm text-slate-600 leading-relaxed">
               By standardizing component designs and tightening in-house quality control across frames, dynamically balanced rollers, and digital Siemens/Lenze drive panels, we deliver our foundational goal:{" "}

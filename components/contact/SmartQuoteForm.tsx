@@ -38,7 +38,9 @@ export default function SmartQuoteForm() {
     `Notes: ${message || "-"}`,
   ].join("\n");
 
-  const mailtoHref = `mailto:${COMPANY_INFO.email}?subject=${encodeURIComponent(
+  const mailtoHref = `mailto:${COMPANY_INFO.email}?cc=${encodeURIComponent(
+    COMPANY_INFO.emails.slice(1).join(",")
+  )}&subject=${encodeURIComponent(
     `Machine Quotation Request — ${machineName}`
   )}&body=${encodeURIComponent(formattedBody)}`;
 

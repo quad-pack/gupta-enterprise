@@ -19,7 +19,7 @@ export default function GalleryPage() {
             Factory Photos &amp; Machine Videos
           </h1>
           <p className="mt-4 text-sm text-slate-300 leading-relaxed">
-            Showroom machinery lines and shop-floor assemblies from our Kalpataru Industrial Estate works near Khatraj Cross Road, Karoli, Ta: Kalol, Dist. Gandhinagar.
+            Showroom machinery lines and live client-site shop-floor assemblies from our Kalpataru Estate works on Karoli Road, Taluka Kalol, District Gandhinagar.
           </p>
         </div>
       </section>

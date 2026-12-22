@@ -83,7 +83,7 @@ export default function HomePage() {
           <div className="lg:col-span-5 grid grid-cols-2 gap-3.5">
             {[
               { code: "GE-CANT 750", title: "Cantilever Slitter", metric: "300 – 750 MPM", sub: "Alu-Alu, Blister & PVC/PVDC", slug: "cantilever-slitting-machine" },
-              { code: "GE-VMCH 100", title: "VMCH Blister Coater", metric: "5+2 Zone Tunnel", sub: "20–25 µm Pharma Foil + Shellac", slug: "vmch-coating-machine" },
+              { code: "GE-VMCH 100", title: "VMCH Blister Coater", metric: "6+2 Zone Tunnel", sub: "20–40 µm Pharma Foil + Shellac", slug: "vmch-coating-machine" },
               { code: "GE-ALU 100", title: "Alu-Alu Laminator", metric: "OPA / Al / PVC Cold-Form", sub: "100–120 MPM Barrier Line", slug: "alu-alu-lamination-machine" },
               { code: "GE-ROTO 250", title: "Rotogravure Press", metric: "6–8+ Colors • 250 MPM", sub: "ELS Auto-Register Print Line", slug: "rotogravure-printing-machine" },
             ].map((card) => (
@@ -114,7 +114,7 @@ export default function HomePage() {
           {[
             { icon: Gauge, val: "Up to 750 MPM", label: "High-Speed Cantilever Slitting" },
             { icon: Cog, val: "Siemens & Lenze", label: "Standardized Digital AC Drives" },
-            { icon: Layers, val: "800 – 1500 mm", label: "Tailor-Built Web Working Widths" },
+            { icon: Layers, val: "Up to 1600 mm", label: "Tailor-Built Web Working Widths" },
             { icon: Globe2, val: "Worldwide Support", label: "On-Site Service & Spares Ready" },
           ].map((s) => {
             const Icon = s.icon;
@@ -264,8 +264,8 @@ export default function HomePage() {
             </Link>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {CLIENT_SITE_VIDEOS.map((vid) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            {CLIENT_SITE_VIDEOS.slice(0, 6).map((vid) => (
               <div
                 key={vid.id}
                 className="rounded-2xl bg-brand-navy border border-slate-800 overflow-hidden shadow-lg flex flex-col justify-between"
@@ -305,6 +305,16 @@ export default function HomePage() {
                 </div>
               </div>
             ))}
+          </div>
+
+          <div className="text-center pt-2">
+            <Link
+              href="/gallery"
+              className="inline-flex items-center gap-2 rounded-xl bg-amber-500 hover:bg-amber-400 px-6 py-3 text-xs sm:text-sm font-bold text-slate-950 transition"
+            >
+              Watch All {CLIENT_SITE_VIDEOS.length} Live Client Videos &amp; Photos
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </section>

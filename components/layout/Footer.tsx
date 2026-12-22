@@ -87,23 +87,33 @@ export default function Footer() {
                 </p>
               </div>
             </div>
-            <div className="flex items-center gap-2.5">
-              <Phone className="w-4 h-4 text-amber-400 shrink-0" />
-              <a
-                href={`tel:${COMPANY_INFO.phone.replace(/\s+/g, "")}`}
-                className="font-bold text-white hover:text-amber-300"
-              >
-                {COMPANY_INFO.phone}
-              </a>
+            <div className="flex items-start gap-2.5">
+              <Phone className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+              <div className="flex flex-col gap-1">
+                {COMPANY_INFO.phones.map((num) => (
+                  <a
+                    key={num}
+                    href={`tel:${num.replace(/\s+/g, "")}`}
+                    className="font-bold text-white hover:text-amber-300"
+                  >
+                    {num}
+                  </a>
+                ))}
+              </div>
             </div>
-            <div className="flex items-center gap-2.5">
-              <Mail className="w-4 h-4 text-amber-400 shrink-0" />
-              <a
-                href={`mailto:${COMPANY_INFO.email}`}
-                className="text-slate-200 hover:text-white break-all"
-              >
-                {COMPANY_INFO.email}
-              </a>
+            <div className="flex items-start gap-2.5">
+              <Mail className="w-4 h-4 text-amber-400 shrink-0 mt-0.5" />
+              <div className="flex flex-col gap-1">
+                {COMPANY_INFO.emails.map((addr) => (
+                  <a
+                    key={addr}
+                    href={`mailto:${addr}`}
+                    className="text-slate-200 hover:text-white break-all"
+                  >
+                    {addr}
+                  </a>
+                ))}
+              </div>
             </div>
             <a
               href={`https://wa.me/${COMPANY_INFO.whatsappDigits}`}

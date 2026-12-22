@@ -101,7 +101,7 @@ export default function FactoryGalleryClient() {
             Gupta Enterprise Converting Machinery in Action
           </h2>
           <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
-            Shop-floor engineering showcase highlighting our heavy-duty fabricated frames, Siemens digital AC drive panels, air-shaft rewind assemblies, and thermal drying tunnels at our Karoli, Kalol (Gandhinagar) works.
+            Shop-floor engineering showcase highlighting our heavy-duty fabricated frames, Siemens digital AC drive panels, air-shaft rewind assemblies, and thermal drying tunnels at our Kalpataru Estate, Karoli Road (Kalol, Gandhinagar) works.
           </p>
         </div>
       </div>

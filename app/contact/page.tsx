@@ -7,7 +7,7 @@ import { COMPANY_INFO } from "@/data/machines";
 export const metadata: Metadata = {
   title: "Contact & Request Quotation | Gupta Enterprise",
   description:
-    "Contact Gupta Enterprise at Kalpataru Industrial Estate, Karoli, Ta: Kalol, Gandhinagar (+91 89809 32268, kashinath.gupta101@gmail.com) for Converting, Foil & Lamination machinery.",
+    "Contact Gupta Enterprise at Kalpataru Estate, Karoli Road, Taluka Kalol, Gandhinagar (+91 89809 32268 / +91 75675 90108, anil.gupta@gupta-enterprise.com) for Converting, Foil & Lamination machinery.",
 };
 
 export default function ContactPage() {
@@ -56,27 +56,37 @@ export default function ContactPage() {
 
                 <div className="flex items-start gap-3">
                   <Phone className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
-                  <div>
+                  <div className="space-y-1">
                     <div className="font-bold text-white">Direct Phone</div>
-                    <a
-                      href={`tel:${COMPANY_INFO.phone.replace(/\s+/g, "")}`}
-                      className="text-blue-300 hover:text-blue-200 font-bold"
-                    >
-                      {COMPANY_INFO.phone}
-                    </a>
+                    <div className="flex flex-col gap-1">
+                      {COMPANY_INFO.phones.map((num) => (
+                        <a
+                          key={num}
+                          href={`tel:${num.replace(/\s+/g, "")}`}
+                          className="text-blue-300 hover:text-blue-200 font-bold"
+                        >
+                          {num}
+                        </a>
+                      ))}
+                    </div>
                   </div>
                 </div>
 
                 <div className="flex items-start gap-3">
                   <Mail className="w-5 h-5 text-amber-400 shrink-0 mt-0.5" />
-                  <div>
-                    <div className="font-bold text-white">Email Address</div>
-                    <a
-                      href={`mailto:${COMPANY_INFO.email}`}
-                      className="text-blue-300 hover:text-blue-200 font-semibold break-all"
-                    >
-                      {COMPANY_INFO.email}
-                    </a>
+                  <div className="space-y-1">
+                    <div className="font-bold text-white">Email Addresses</div>
+                    <div className="flex flex-col gap-1">
+                      {COMPANY_INFO.emails.map((addr) => (
+                        <a
+                          key={addr}
+                          href={`mailto:${addr}`}
+                          className="text-blue-300 hover:text-blue-200 font-semibold break-all"
+                        >
+                          {addr}
+                        </a>
+                      ))}
+                    </div>
                   </div>
                 </div>
 

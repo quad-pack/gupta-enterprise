@@ -56,6 +56,12 @@ export default function Header() {
               {COMPANY_INFO.phone}
             </a>
             <a
+              href={`tel:${COMPANY_INFO.secondaryPhone.replace(/\s+/g, "")}`}
+              className="hidden sm:inline-flex items-center gap-1 font-semibold text-slate-200 hover:text-amber-300 transition"
+            >
+              <span>/ {COMPANY_INFO.secondaryPhone}</span>
+            </a>
+            <a
               href={`https://wa.me/${COMPANY_INFO.whatsappDigits}?text=${encodeURIComponent(
                 "Hello Gupta Enterprise team, I would like information about your converting machinery."
               )}`}
